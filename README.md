@@ -22,6 +22,7 @@ Sibling project — **[Leafletting Map](https://github.com/Daemeous/leaflet-map)
 | Stockton North & West | https://daemeous.github.io/stockton-north-west/ |
 | Staffordshire Moorlands | https://daemeous.github.io/staffordshire-moorlands/ |
 | Lewes | https://daemeous.github.io/lewes/ |
+| Wyre Forest | https://daemeous.github.io/wyre-forest/ |
 
 The tooling that creates and deploys a new area's Google Sheet + Apps Script backend (via `clasp`) lives in **[leaflet-pipeline](https://github.com/Daemeous/leaflet-pipeline)**, not in this repo. The road-snapping/clustering script that turns raw reports into prioritised sections (`cluster_potholes.py`) lives there too.
 
